@@ -7,4 +7,4 @@
 ✅ بصورت پروژه محور به همراه سورس کدهای جداگانه هرجلسه
 
 پیش نمایش تصویری از دوره ی آموزشی :
-<img width="3828" height="1676" alt="Untitled" src="https://github.com/user-attachments/assets/485f5411-f240-4eca-baf5-5597f8402422" />
+<img width="1920" height="1080" alt="Race Car game" src="https://github.com/user-attachments/assets/209b6dda-57cf-43bc-8bdc-a0b12b8e8151" />
